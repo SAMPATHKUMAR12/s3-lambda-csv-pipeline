@@ -16,3 +16,24 @@ variable "owner" {
   type        = string
   default     = "sam"
 }
+
+
+
+
+variable "required_columns" {
+  description = "Comma-separated column names every uploaded CSV must contain"
+  type        = string
+  default     = "order_id,product,quantity"
+}
+
+variable "lambda_timeout" {
+  description = "Lambda timeout in seconds"
+  type        = number
+  default     = 30
+}
+
+variable "log_retention_days" {
+  description = "How long CloudWatch keeps Lambda logs"
+  type        = number
+  default     = 14
+}
