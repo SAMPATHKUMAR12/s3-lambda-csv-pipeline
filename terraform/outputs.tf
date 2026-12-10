@@ -10,3 +10,10 @@ output "output_bucket_name" {
   description = "Processed JSON files land here"
 }
 
+output "lambda_function_name" {
+  value = aws_lambda_function.processor.function_name
+}
+
+output "log_group_name" {
+  value = aws_cloudwatch_log_group.lambda.name
+}
