@@ -17,3 +17,8 @@ output "lambda_function_name" {
 output "log_group_name" {
   value = aws_cloudwatch_log_group.lambda.name
 }
+
+
+output "sns_topic_arn" {
+  value = aws_sns_topic.notifications.arn
+}

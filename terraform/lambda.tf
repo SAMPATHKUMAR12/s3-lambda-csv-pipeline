@@ -26,6 +26,8 @@ resource "aws_lambda_function" "processor" {
     variables = {
       OUTPUT_BUCKET    = aws_s3_bucket.this["output"].bucket
       REQUIRED_COLUMNS = var.required_columns
+      SNS_TOPIC_ARN    = aws_sns_topic.notifications.arn
+
     }
   }
 
@@ -62,3 +64,5 @@ resource "aws_s3_bucket_notification" "input" {
 
   depends_on = [aws_lambda_permission.allow_s3]
 }
+
+

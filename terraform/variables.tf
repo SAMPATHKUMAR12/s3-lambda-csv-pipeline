@@ -37,3 +37,9 @@ variable "log_retention_days" {
   type        = number
   default     = 14
 }
+
+
+variable "notification_email" {
+  description = "Email address that receives success/failure notifications"
+  type        = string
+}
